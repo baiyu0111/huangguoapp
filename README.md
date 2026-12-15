@@ -8,8 +8,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/平台-Android_7.0%2B-333333" alt="平台" />
-  <img src="https://img.shields.io/badge/版本-v1.0.5-F2AD24" alt="版本" />
   <img src="https://img.shields.io/badge/内容-18%2B-C96442" alt="18+" />
+  <img src="https://img.shields.io/github/v/release/baiyu0111/huangguoapp?color=F2AD24&label=最新版" alt="最新版" />
 </p>
 
 全分集免费观看的短剧 App。竖屏沉浸式体验，打开即播，无需充值、无需金币、无需 VIP。
@@ -28,9 +28,9 @@
 
 ## 📥 下载
 
-点击下载最新版安装包：
+👉 [**前往 Releases 下载最新版**](https://github.com/baiyu0111/huangguoapp/releases/latest)
 
-👉 [**lifuqing.apk**](lifuqing.apk)
+（在 Release 页面的 Assets 中下载 `lifuqing.apk`）
 
 ## 📱 安装方法
 
@@ -42,10 +42,6 @@
 
 - 仅支持 Android 7.0 及以上版本
 - 内容来自第三方公开站点，仅供个人学习研究使用，请勿用于商业用途
-
-## 🔗 相关
-
-- 源码仓库：[HGAPP](https://github.com/baiyu0111/HGAPP)（私有）
 
 ---
 
